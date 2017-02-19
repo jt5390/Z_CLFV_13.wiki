@@ -14,7 +14,7 @@
  9. Run analysis: gunzip -c Ztautau_mue_100k.hepmc.gz | rivet -a MC_ZMUE --analysis-path=$PWD
 
 
-instruction on running sherpa
+        instruction on running sherpa
 1. in Analysis folder: git init
 2. git clone https://github.com/jt5390/Z_CLFV_13
 3. cd Z_CLFV_13
