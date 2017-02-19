@@ -21,6 +21,6 @@
  5. see run card: emacs Run.dat
  6. cd ..
  7. now to download sherpa docker: docker pull sherpamc/sherpa-basic:2.2.2
- 8. enables multi-particle interaction: alias mpiSherpa='docker run -it  --rm -u `id -u $USER`  -v $PWD:$PWD -w    $PWD sherpamc/sherpa-basic:2.2.2 mpirun -n 6 Sherpa'
+ 8. enable parallel computing interface (n6 =6 threads): alias mpiSherpa='docker run -it  --rm -u `id -u $USER`  -v $PWD:$PWD -w    $PWD sherpamc/sherpa-basic:2.2.2 mpirun -n 6 Sherpa'
  9. test sherpa with 1 event: mpiSherpa -f Run.dat -e 1
  10. Sherpa -f Run.dat EVENT_OUTPUT=HepMC_Short[Ztautau] -e 10k
