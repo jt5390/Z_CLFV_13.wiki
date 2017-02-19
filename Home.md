@@ -24,3 +24,8 @@
 * enable parallel computing interface (n6 =6 threads):  alias mpiSherpa='docker run -it  --rm -u `id -u     $USER`  -v $PWD:$PWD -w    $PWD sherpamc/sherpa-       basic:2.2.2 mpirun -n 6 Sherpa'
 * test sherpa with 1 event: mpiSherpa -f Run.dat -e 1
 * Sherpa -f Run.dat EVENT_OUTPUT=HepMC_Short[Ztautau] -e 10k
+
+
+                   instruction on running on sherpa generated BG
+* cd Analysis
+* rivet --analysis=MC_ZMUE /Users/jessicaturner/Dropbox/Zmue_Project/Analysis/Z_CLFV_13/Ztautau_mue/Ztautau.hepmc  --analysis-path=$PWD
