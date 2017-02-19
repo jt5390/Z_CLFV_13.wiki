@@ -26,6 +26,15 @@
 * Sherpa -f Run.dat EVENT_OUTPUT=HepMC_Short[Ztautau] -e 10k
 
 
-                   instruction on running on sherpa generated BG
+                   instruction on applying analysis Z_MUE to sherpa BG
 * cd Analysis
-* rivet --analysis=MC_ZMUE /Users/jessicaturner/Dropbox/Zmue_Project/Analysis/Z_CLFV_13/Ztautau_mue/Ztautau.hepmc  --analysis-path=$PWD
+* rivet -a MC_ZMUE --pwd Z_CLFV_13/Ztautau_mue/Ztautau.hepmc 
+* make plots in folder Z_tautau_BG_plots: rivet-cmphistos Rivet.yoda -o Z_tautau_BG_plots
+* cd  Z_tautau_BG_plots
+* make the plots from .dat files: make-plots *dat
+* open MC_ZMUE_m_emu.pdf  and open MC_ZMUE_m_emu_truth.pdf
+
+
+
+                    
+
