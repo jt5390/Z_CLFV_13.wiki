@@ -2,7 +2,7 @@
 
 [Make Sherpa read UFO model](page-generate-model)
 
-       instruction on how to use docker and rivet with the basis analysis.
+       instruction on how to use docker and rivet with the basic analysis.
  1. For docker instructions and download https://rivet.hepforge.org/trac/wiki/Docker
  2. mkdir Analysis
  3. cd Analysis
